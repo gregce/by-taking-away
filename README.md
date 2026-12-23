@@ -22,7 +22,7 @@
   <a href="https://github.com/gregce/by-taking-away/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/gregce/by-taking-away/build.yml?style=flat-square&label=build" alt="Build" /></a>
   <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/built_with-Claude_Code_and_Opus_5.6-B4593C?style=flat-square" alt="Built with Claude Code and Opus 5.6" /></a>
   <a href="https://threejs.org"><img src="https://img.shields.io/badge/three.js-0.188-2A2724?style=flat-square" alt="three.js 0.188" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/gregce/by-taking-away?style=flat-square&label=license&color=2A2724" alt="License" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-2A2724?style=flat-square" alt="License: Apache 2.0" /></a>
 </p>
 
 ---
