@@ -135,7 +135,7 @@ The long version, with the exact picture prompts and what went wrong, is in [`do
 
 ## Make your own
 
-[**`PROMPT.md`**](PROMPT.md) is one prompt for Claude Code. It holds everything I asked for that night and the next day, and what Claude learned on the way. Open Claude Code in an empty folder, put your own idea in the place of mine, and paste it.
+[**`PROMPT.md`**](PROMPT.md) is one prompt for Claude Code. It holds everything I asked for that night and the next day, and what Claude learned on the way. Open Claude Code in an empty folder, put your own idea in the place of mine, and paste it. [This is what came out](PROMPT.md#does-it-work) when a fresh agent tried it with another idea.
 
 It takes a night and a lot of tokens. Paid by the token, a run like mine costs several hundred US dollars, so use a Claude plan, or set a limit in the prompt.
 

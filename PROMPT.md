@@ -35,8 +35,9 @@ WHAT IT IS ABOUT
 
 HOW IT SHOULD FEEL
 - Go all out. I want a real 3D scene with real light and real materials, drawn live while I
-  scroll. Where code alone can't make something look good, use a good library, a model or a
-  recording whose license allows it, and tell me which.
+  scroll. Put a photo of the real thing next to everything you draw. Where your own code still
+  looks fake, use a good library, a model or a recording whose license allows it, and tell me
+  which.
 - The story is alive. In every step something happens in the picture that the words alone could
   not show.
 - It works forward and backward. Whoever scrolls back sees it all undone, just as cleanly.
@@ -56,8 +57,8 @@ THE WORDS
   give you a line, take it as it is.
 
 THE PICTURE
-- One world, one light, one calm camera, no cuts. The main thing stays in view, and the words
-  never cover it.
+- One world, one light, one calm camera, no cuts. The main thing stays in view, also between two
+  steps, and the words never cover it.
 - What falls, lands. Nothing hangs in the air when the reader stops.
 - Letters that are part of the picture appear whole. No piece of a letter shows before its time.
 - It fits every window from 320 x 568 to 3440 x 1440, also a phone on its side. Without 3D
@@ -79,8 +80,9 @@ THE CONTROLS
 - Small hints stay out of the way of the title and the name.
 
 THE START
-- The first thing on the screen is the page's own background. Then come the words, and then the
-  picture. Nothing flashes and nothing jumps while it loads, also on a slow connection.
+- The first thing on the screen is the page's own background. Then come the words, then a still
+  picture, and then the 3D. Nothing flashes and nothing jumps while it loads, also on a slow
+  connection.
 
 THE COMPUTER
 - The page draws only while something moves. What moves by itself, like water or leaves, comes
@@ -96,8 +98,9 @@ THE LINK
 HOW TO WORK
 1. Read my material first. Look up every fact, and keep the source. If my idea or my story is
    not quite true, tell me before you build, and say how you would put it.
-2. Write at least three different storyboards in plain words. Let readers with different
-   backgrounds judge them, and build the story from the best parts.
+2. Write at least three different storyboards in plain words: for each step what I read, and
+   what changes in the picture. Let readers with different backgrounds judge them, and build the
+   story from the best parts.
 3. Build the main thing, its material and the light first, and look at one step, large and
    small. Go on only when that step is as good as you can make it.
 4. Then build the rest in parts that don't depend on each other, with several agents at once if
@@ -110,22 +113,16 @@ HOW TO WORK
 8. Report to me here in the terminal, in plain text: what I will read and see, step by step. I
    don't need screenshots.
 
-HOW "BY TAKING AWAY" WAS MADE, the essay that this prompt comes from. Use what fits my idea, and
-leave the rest.
-- An image AI drew the cat on a plain white background. TripoSG turned the drawing into a solid
-  shape, on a laptop. Python programs put a block of stone around it and cut the block into
-  pieces. A small program worked out how each piece falls. three.js draws it all, with shaders
-  written for the marble, the bricks and the light.
-- All of the code and every step are at https://github.com/gregce/by-taking-away. Read
-  docs/HOW-IT-WAS-MADE.md and docs/HOW-THE-PAGE-WORKS.md there before you build.
+AN ESSAY THAT WAS MADE THIS WAY is "By Taking Away". Use what fits my idea, and leave the rest.
+- All of the code and every step are at https://github.com/gregce/by-taking-away, e.g. how one
+  drawing of a cat became a solid 3D shape. Read docs/HOW-IT-WAS-MADE.md and
+  docs/HOW-THE-PAGE-WORKS.md there before you build.
 
 BEFORE YOU SAY IT IS DONE, measure these on the built page and give me the numbers. Before you
 trust a test, show that it can fail.
 - Every line of words against the picture behind it, once the line stands still: at least 7 to
   1, and 4.5 to 1 for small labels in the picture.
-- Flashes: never more than three in a second, also when somebody scrolls fast. A flash is a
-  tenth of the full brightness or more, up and down again. If a fast scroll flashes, let the
-  picture follow it a little later.
+- Flashes: never more than three in a second, also when somebody scrolls fast.
 - The start: with a slow connection, with a file missing, without 3D, and in the middle of the
   story.
 - Small phone, tablet, laptop and big screen, in Chrome, Safari and Firefox. Fast, slow and
@@ -133,6 +130,21 @@ trust a test, show that it can fail.
 - What the computer does when nobody touches the page: nothing.
 - What you did not test. Say it openly.
 ```
+
+## Does it work?
+
+Claude tested it on another idea. A fresh agent got only the first version of this prompt, with an essay about the tides in the brackets. It worked alone and without sound, and in 32 minutes it built the first 6 of 26 steps:
+
+<table>
+<tr>
+<td width="50%"><img src="docs/readme/test-1.jpg" alt="The first step of the test: a wooden boat floats beside a harbor wall. The words say that by this time tomorrow it will have travelled 28,500 kilometers" /></td>
+<td width="50%"><img src="docs/readme/test-4.jpg" alt="The fourth step of the test: the water is gone, the wall stands bare, and the boat lies in the mud" /></td>
+</tr>
+</table>
+
+A second agent then checked the page. The words were good, the facts were right, and the page ran cleanly forward and backward. But the seaweed looked like strips of paper, the boat slipped out of view on a phone between two steps, and the agent said only at the end that the idea was not quite true. The prompt above has a line for each of these now.
+
+Nobody has made a whole essay with it yet. If you do, [show me](https://github.com/gregce/by-taking-away/issues).
 
 ## The changes that are already in it
 
