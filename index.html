@@ -1,0 +1,367 @@
+<!doctype html>
+<!-- The words of this essay and its notes are (c) 2026 Greg Ceccarelli, all rights reserved. The code in this file is
+     under the Apache License 2.0. See NOTICE in https://github.com/gregce/by-taking-away -->
+<html lang="en" class="flat">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>By Taking Away · Greg Ceccarelli</title>
+<meta name="description" content="How making software turned from laying bricks into carving stone.">
+<meta name="author" content="Greg Ceccarelli">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Greg Ceccarelli">
+<meta property="og:title" content="By Taking Away">
+<meta property="og:description" content="We used to build software brick by brick. Now it's more like sculpting. I'll show you with a cat.">
+<meta property="og:image" content="%SHARE%">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A cat looks at you. Its left half is laid from red bricks, and more bricks fly in. Its right half is carved from white marble. A chisel stands at its shoulder, and chips fly off.">
+<meta property="article:published_time" content="2026-12-22">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@gregce10">
+<meta name="twitter:creator" content="@gregce10">
+<meta name="theme-color" content="#1d1c1a">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="color-scheme" content="dark">
+<script>/* Nothing shows until the script of the page has put the first words at their place. If it takes long, they come without it. If it never comes, all words simply run down the page. */
+(() => { const c = document.documentElement.classList, plain = () => c.replace('early', 'flat'); c.replace('flat', 'early'); addEventListener('error', (e) => { if (e.target === window || e.target.tagName === 'SCRIPT') plain() }, true); setTimeout(() => { if (c.contains('early') && scrollY < 9) c.add('late') }, 2500); setTimeout(plain, 6000) })()</script>
+<link rel="stylesheet" href="/src/styles.css">
+<script type="module" src="/src/main.js"></script>
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+<div id="tall" aria-hidden="true"><i></i><b>the cat sits</b></div>
+<button id="sound" type="button" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.6v4.8h3.4L12 18.4V5.6L7.4 9.6z"/><path class="waves" d="M15.4 9.2a4 4 0 0 1 0 5.6M18 6.6a7.6 7.6 0 0 1 0 10.8"/><path class="mute" d="m15.8 9.8 4.6 4.6m0-4.6-4.6 4.6"/></svg><span>Sound</span></button>
+<main>
+
+<section class="step" id="title" style="--hold: 45svh"><div class="words">
+  <h1>By Taking Away</h1>
+  <p>We used to build software brick by brick.</p>
+  <p>Now it’s more like sculpting.</p>
+  <p>I’ll show you with a cat.</p>
+  <p class="by"><a href="https://www.gregceccarelli.com">Greg Ceccarelli</a> <time datetime="2026-12">December 2026</time></p>
+  <p class="small hint">Scroll. You can always go back.</p>
+  <p class="alt">Picture: the face of a marble block. The title is cut into it.</p>
+</div></section>
+
+<section class="step" id="y2006" style="--hold: 62svh"><div class="words">
+  <h2>2006</h2>
+  <p>First you drew the whole cat, down&nbsp;to&nbsp;the&nbsp;toes.</p>
+  <p class="alt">Picture: white chalk draws a sitting cat on a dark wall, from the front and from the side, with every measure.</p>
+</div></section>
+
+<section class="step" id="a-year" style="--hold: 180svh"><div class="words">
+  <p>Knowing what to build felt like the quick part.</p>
+  <p data-on="0.15">Building it took a year.</p>
+  <p class="alt">Picture: a brown brick cat grows on a round table, one brick at a time. On the wall, a chalk stroke counts each day.</p>
+</div></section>
+
+<section class="step" id="near-the-end" style="--hold: 90svh"><div class="words">
+  <p>The customer only saw it near the end.</p>
+  <p data-on="0.4">“Could it be lying down?”</p>
+  <p class="alt">Picture: the brick cat is nearly done. Chalk draws another cat on the wall, and that one lies down.</p>
+</div></section>
+
+<section class="step" id="start-again" style="--hold: 65svh"><div class="words">
+  <p>Then you started again.</p>
+  <p class="small" data-on="0.45">Microsoft did in 2004, three years into Longhorn, the Windows that became Vista. It had grown too tangled to work.</p>
+  <p class="alt">Picture: all the bricks fall into a heap. The table is empty again.</p>
+</div></section>
+
+<section class="step" id="y2016" data-stops=".38 .97" style="--hold: 95svh"><div class="words">
+  <h2>2016</h2>
+  <p>Now you made a small one first, and showed it after two weeks. Then a better one.</p>
+  <p class="alt">Picture: three small brick cats land on the table. Each is a bit better than the one before.</p>
+</div></section>
+
+<section class="step" id="two-weeks" style="--hold: 80svh"><div class="words">
+  <p>“Could it be lying down?”</p>
+  <p data-on="0.42">This time it cost only two weeks.</p>
+  <p data-on="0.72">But a person still laid every brick.</p>
+  <p class="alt">Picture: a fourth small cat arrives, and it lies down.</p>
+</div></section>
+
+<section class="step" id="eleven" data-stops=".12 .97" style="--hold: 105svh"><div class="words">
+  <p>And you couldn’t just pull a brick out.</p>
+  <p class="act"><button type="button" class="key" data-go=".56">Pull one out</button></p>
+  <p data-on="0.5">Once, a programmer pulled out 11 lines of code. Thousands of programs were leaning on them.</p>
+  <p class="alt">Picture: one brick is pulled out of a small cat. Then all four cats fall apart.</p>
+</div></section>
+
+<section class="step" id="y2022" data-stops=".54 .97" style="--hold: 90svh"><div class="words">
+  <h2>2022</h2>
+  <p>Then an AI guessed the next brick.</p>
+  <p class="act"><button type="button" class="key" data-go=".90">Take it</button></p>
+  <p data-on="0.66">It felt faster, but it was still one brick at a time.</p>
+  <p class="alt">Picture: a brick cat that is not finished. Pale bricks float beside it and show where the next one could go. Then the last bricks are laid.</p>
+</div></section>
+
+<section class="step" id="how-big" style="--hold: 85svh"><div class="words">
+  <p>After that, you could give the AI a bigger job every year.</p>
+  <p data-on="0.45">About half of them came out right.</p>
+  <p class="alt">Picture: the outline of a cat, drawn in the air. Beside it lies one small crumb of marble, with the words: a 40-second job if a person did it.</p>
+</div></section>
+
+<section class="step" id="y2023" style="--hold: 90svh"><div class="words">
+  <h2>2023</h2>
+  <div class="ask" data-type=".04 .22" data-send=".30" data-go=".5"><p class="typed">two paws</p><button type="button" aria-label="Ask for two paws"></button></div>
+  <p data-on="0.42">You copied and pasted them in yourself.</p>
+  <p class="alt">Picture: two marble paws land beside the outline, with the words: a 4-minute job if a person did it. Then they move into it.</p>
+</div></section>
+
+<section class="step" id="y2024" style="--hold: 95svh"><div class="words">
+  <h2>2024</h2>
+  <p>I’d managed people who build software for so long that I’d forgotten how.</p>
+  <div class="ask" data-type=".22 .40" data-send=".48" data-go=".72"><p class="typed">a head</p><button type="button" aria-label="Ask for a head"></button></div>
+  <p data-on="0.7">This time the AI put it on for me. My&nbsp;first app was horribly ugly.</p>
+  <p class="alt">Picture: a marble head lands on the outline, with the words: a 40-minute job if a person did it. It is upside down.</p>
+</div></section>
+
+<section class="step" id="y2025" data-stops=".55 .97" style="--hold: 90svh"><div class="words">
+  <h2>2025</h2>
+  <div class="ask" data-type=".04 .18" data-send=".26" data-go=".75"><p class="typed">a cat</p><button type="button" aria-label="Ask for a cat"></button></div>
+  <p data-on="0.3">Now you could leave the room.</p>
+  <p data-on="0.7">You came back to a whole cat. It was almost right.</p>
+  <p class="alt">Picture: the light goes out and comes back. A whole marble cat sits there, with the words: a 6-hour job if a person did it. It has five legs.</p>
+</div></section>
+
+<section class="step" id="y2026" data-stops=".70 .97" style="--hold: 115svh"><div class="words">
+  <h2>2026</h2>
+  <div class="ask" data-type=".04 .16" data-send=".24" data-go="1"><p class="typed">a cat</p><button type="button" aria-label="Ask for a cat again"></button></div>
+  <p data-on="0.26">I asked again and went to bed.</p>
+  <p data-on="0.80">By morning the AI had made far too much. I&nbsp;only wanted a cat.</p>
+  <p class="alt">Picture: night. Moonlight falls on the wall. Something heavy lands in front of it. In the morning a big block of marble stands on the table.</p>
+</div></section>
+
+<section class="step" id="more-stone" style="--hold: 65svh"><div class="words">
+  <p>There’s more stone here than cat.</p>
+  <p data-on="0.45">It’s in there somewhere.</p>
+  <p class="alt">Picture: the outline of the cat is drawn on the block. The block is much bigger. Beside it stand the words: about a week’s work if a person did it.</p>
+</div></section>
+
+<section class="step" id="by-force" style="--hold: 95svh"><div class="words">
+  <p>With bricks, you build by adding.</p>
+  <p data-on="0.26">Almost 500 years ago Michelangelo wrote that you make a sculpture by taking away.</p>
+  <p class="small" data-on="0.75">The stone says it in his Italian.</p>
+  <p class="alt">Picture: four Italian words are cut into the stone: per forza di levare.</p>
+</div></section>
+
+<section class="step" id="say-it" data-stops=".25 .56 .97" style="--hold: 130svh"><div class="words">
+  <h2>Say it</h2>
+  <p>Now I say exactly what I want.</p>
+  <div class="ask tall" data-type=".04:0 .12:5 .30:5 .44:17 .60:17 .80:99" data-send=".92" data-go="1"><p class="typed">a cat, sitting up, tail around its front&nbsp;paws</p><button type="button" aria-label="Start the carving"></button></div>
+  <p class="alt">Picture: a blurred light inside the stone turns into a clear cat while the sentence grows.</p>
+</div></section>
+
+<section class="step" id="stonecutter" style="--hold: 140svh"><div class="words">
+  <p>The story goes that Michelangelo once did the same. He stood beside a stonecutter and talked.</p>
+  <p class="order" data-on="0.12">“Take this away today.”</p>
+  <p class="order" data-on="0.4">“Flatten it here.”</p>
+  <p class="order" data-on="0.66">“Polish it there.”</p>
+  <p class="alt">Picture: with each order a layer of stone breaks off the block and falls.</p>
+</div></section>
+
+<section class="step" id="carve" style="--hold: 110svh"><div class="words">
+  <p data-on="0.45">The stonecutter had carved a statue without noticing.</p>
+  <p class="alt">Picture: the last stone falls, and a marble cat sits in the rubble.</p>
+</div></section>
+
+<section class="step" id="lazy" style="--hold: 95svh"><div class="words">
+  <h2>Take away</h2>
+  <div class="ask" data-type=".04 .32" data-send=".40" data-go=".62"><p class="typed">make it nice, and give it a&nbsp;hat</p><button type="button" aria-label="Ask for something nice, with a hat"></button></div>
+  <p data-on="0.68">I never said what “nice” was. So the AI decided.</p>
+  <p class="alt">Picture: the cat gets a top hat, an umbrella, a signpost, a door in its chest, a fifth leg and a second tail.</p>
+</div></section>
+
+<section class="step" id="messages" data-stops=".24 .48 .71 .97" style="--hold: 215svh"><div class="words">
+  <p>So I take things away. I really typed these.</p>
+  <div class="said">
+    <p class="typed" data-type=".03 .15" data-hit=".18">i literally just want a SIMPLE product</p>
+    <p class="typed" data-type=".27 .39" data-hit=".42">like i don’t want this in the app anymore</p>
+    <p class="typed" data-type=".51 .62" data-hit=".65">also why are you creating those?</p>
+    <p class="typed" data-type=".75 .87" data-hit=".90">i thought we long solved this</p>
+  </div>
+  <p class="alt">Picture: with each message something breaks off the cat and falls on the table.</p>
+</div></section>
+
+<section class="step" id="hat" data-stops=".20 .50 .97" style="--hold: 105svh"><div class="words">
+  <p>The hat was my idea.</p>
+  <p data-on="0.22">In real life it was a feature I’d asked for. The program worked just as well without it.</p>
+  <p class="alt">Picture: only the hat is left. Then it falls too, and the cat stays as it was.</p>
+</div></section>
+
+<section class="step" id="too-many-words" data-stops=".14 .48 .97" style="--hold: 135svh"><div class="words">
+  <p class="carved" data-cut=".50">Welcome to the cat! In this section, you will learn what the cat does and why it matters. It’s important to note that <b>the cat sits.</b> Sitting is a key feature of the cat, because a cat that sits can be viewed from many different angles. Please note that the cat has two ears. The ears are located on the head, which is located at the top of the cat. If you have questions about the cat, the ears or the sitting, please read this section again. In summary, the cat is a cat, and it is sitting.</p>
+  <p class="typed said-one" data-type=".18 .44" data-gone=".84">there is WAY too much explanatory text here, remove all but ESSENTIAL INFORMATION (as&nbsp;less&nbsp;as&nbsp;possible)</p>
+  <p class="alt">Picture: the long text falls away, and three words stay: the cat sits.</p>
+</div></section>
+
+<section class="step" id="done" style="--hold: 80svh"><div class="words">
+  <h2>Look</h2>
+  <p>Then the AI says it’s done.</p>
+  <p data-on="0.42">From here, it looks done.</p>
+  <p class="alt">Picture: the marble cat is polished. From the front it is perfect.</p>
+</div></section>
+
+<section class="step" id="no-back" style="--hold: 100svh"><div class="words">
+  <p>So I walk around it.</p>
+  <p data-on="0.74">There’s no back.</p>
+  <p class="alt">Picture: the table turns. Behind, the cat is hollow, and crooked sticks and string hold it up.</p>
+</div></section>
+
+<section class="step" id="ticks" style="--hold: 80svh"><div class="words">
+  <p>The AI had tested its own work.</p>
+  <button type="button" class="ticks" data-draw=".05 .42" data-send=".56" aria-label="19 tests that can only say yes"></button>
+  <p data-on="0.52">19 of its tests could only say yes. I&nbsp;took them out.</p>
+  <p class="alt">Picture: nineteen ticks are drawn beside the hollow cat. Then they fade.</p>
+</div></section>
+
+<section class="step" id="fronts" data-stops=".30 .70 .97" style="--hold: 130svh"><div class="words">
+  <p>It called these 51 jobs done.</p>
+  <p data-on="0.72">A second AI found something to fix in 35 of them.</p>
+  <p class="alt">Picture: 51 small marble cats turn around. 35 of them are hollow.</p>
+</div></section>
+
+<section class="step" id="look" data-stops=".45 .97" style="--hold: 120svh"><div class="words">
+  <p>So I look.</p>
+  <p data-on="0.14">Each little stone is a message I’ve typed to an AI. About half of them change nothing. I’m&nbsp;just looking.</p>
+  <p class="alt">Picture: little stones rain onto the floor and make two heaps of almost the same size. One says 3,277 just looking, and the other says 3,046 everything else. On the table the cat’s back closes.</p>
+</div></section>
+
+<section class="step" id="stop" style="--hold: 140svh"><div class="words">
+  <h2>Stop</h2>
+  <p>There. Now it’s right.</p>
+  <p data-on="0.34">One more cut.</p>
+  <p data-on="0.55">One more.</p>
+  <p data-on="0.73">One more.</p>
+  <p class="alt">Picture: the cat turns around and is whole. Then it gets thinner with every cut.</p>
+</div></section>
+
+<section class="step" id="pebble" style="--hold: 55svh"><div class="words">
+  <p>This was a cat.</p>
+  <p data-on="0.42">In marble, that would be the end.</p>
+  <p class="alt">Picture: a small round pebble lies on the table.</p>
+</div></section>
+
+<section class="step" id="undo" data-stops=".52 .97" style="--hold: 115svh"><div class="words">
+  <h2>Undo</h2>
+  <div class="ask" data-type=".06 .22" data-send=".30" data-go=".6"><p class="typed">bring back the cat</p><button type="button" aria-label="Ask for the cat back"></button></div>
+  <p data-on="0.5">In software you can go back to any version you saved.</p>
+  <p data-on="0.74">Once an AI tidied up, and threw away designs that nobody had saved.</p>
+  <p class="alt">Picture: the pebble grows back into the cat.</p>
+</div></section>
+
+<section class="step" id="other-cat" style="--hold: 150svh"><div class="words">
+  <p>“Could it be lying down?”</p>
+  <p data-on="0.15">Sure.</p>
+  <p class="alt">Picture: all the stone flies back, and the block is closed again. It tips over. The stone falls off, and this time the cat lies down.</p>
+</div></section>
+
+<section class="step" id="end" style="--hold: 150svh"><div class="words">
+  <p>Building it takes a night now.</p>
+  <p data-on="0.24">I thought that would make it easier to know what to build.</p>
+  <p data-on="0.5">That part is taking longer.</p>
+  <div class="ask empty" data-on=".72" aria-hidden="true"><p class="typed" data-wish="a cat"></p><button type="button" tabindex="-1"></button></div>
+  <p class="alt">Picture: evening. The cat lies on the table. On the wall, chalk strokes count the days. In the box, “a cat” is typed and then taken away again. The box stays empty.</p>
+</div></section>
+
+</main>
+
+<footer id="notes">
+  <h2>Notes</h2>
+  <section>
+    <h3>The two programs</h3>
+    <div>
+      <p>Most of this comes from work with AI agents on two programs of mine. An agent is an AI that does a whole job by itself. <a href="https://tortie.sh">Tortie</a> is a Mac app for working with many agents at once. <a href="https://specstory.com/runstory">RunStory</a> runs a program after an agent has changed it, and tells the agent what broke.</p>
+    </div>
+  </section>
+  <section>
+    <h3>My messages</h3>
+    <div>
+      <p>These five are real. I typed them to AI agents in 2026, each as part of a longer message. The spelling is mine.</p>
+      <dl class="mine">
+        <div><dt>“i literally just want a SIMPLE product”</dt><dd>A setting for what one run may cost. It was gone before midnight. <span>5 October 2026</span></dd></div>
+        <div><dt>“like i don’t want this in the app anymore”</dt><dd>A window that only showed what had scrolled out of sight. <span>30 September 2026</span></dd></div>
+        <div><dt>“also why are you creating those?”</dt><dd>532 leftover files in 17 folders. They were gone two minutes later. <span>8 September 2026</span></dd></div>
+        <div><dt>“i thought we long solved this”</dt><dd>A tab that came back after I had closed it. <span>9 October 2026</span></dd></div>
+        <div><dt>“there is WAY too much explanatory text here”</dt><dd>170 words above one box. 16 were left. <span>18 August 2026</span></dd></div>
+      </dl>
+      <p>The short requests in the boxes, e.g. “two paws”, were written for this page.</p>
+    </div>
+  </section>
+  <section>
+    <h3>How big a job?</h3>
+    <div>
+      <p>The stones follow a measure by <a href="https://metr.org/time-horizons/">METR</a>, a research group. It gives an AI jobs to do on a computer. The time beside a stone is how long a skilled person needs for a job. The best AI of that year got jobs of that length right in about half of its tries. So the time says how hard the jobs were. It doesn’t say how long the AI worked.</p>
+      <table>
+        <thead><tr><th scope="col">Year</th><th scope="col">Best AI</th><th scope="col">Time for a person</th><th scope="col">Could also be</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">2022</th><td>GPT-3.5</td><td>36 seconds</td><td>15 to 67 seconds</td></tr>
+          <tr><th scope="row">2023</th><td>GPT-4</td><td>4 minutes</td><td>2 to 8 minutes</td></tr>
+          <tr><th scope="row">2024</th><td>o1</td><td>39 minutes</td><td>21 to 65 minutes</td></tr>
+          <tr><th scope="row">2025</th><td>GPT-5.2</td><td>6 hours</td><td>3 to 14 hours</td></tr>
+          <tr><th scope="row">2026</th><td>GPT-6 Astra</td><td>40 hours</td><td>13 to 2,645 hours</td></tr>
+        </tbody>
+      </table>
+      <p>The stones are only roughly to scale. The block is as big as 9 cats, and the measure says about 7. The number for 2022 comes from an older set of jobs. <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">The 2026 set</a> adds newer and harder ones, and its number is very uncertain. 40 hours is a week of work.</p>
+    </div>
+  </section>
+  <section>
+    <h3>2006</h3>
+    <div>
+      <p>The year in “Building it took a year” is a round number. <a href="https://cacm.acm.org/opinion/software/">In a 2006 study</a> the usual project took less than eight months. Microsoft <a href="https://web.archive.org/web/20170126080852/https://technet.microsoft.com/en-us/itpro/windows/manage/waas-overview">wrote later</a> that people used to see a new Windows near the end, when it was nearly ready.</p>
+      <p>In 2001 Bill Gates <a href="https://web.archive.org/web/20021222024708/http://www.microsoft.com/BillGates/speeches/2001/10-23pdc.asp">named 2003</a> as the next big date for Windows. Microsoft called that work Longhorn. In 2004 it <a href="https://research.cs.queensu.ca/home/cisc853/readings/papers/microsoftLonghorn.pdf">started again</a>, because the program had become too complex to run properly. As Windows Vista it <a href="https://www.pbs.org/newshour/show/microsoft-releases-latest-windows-platform">went on sale</a> in January 2007. Not everybody worked this way. <a href="https://jacobfilipp.com/DrDobbs/articles/DDJ/2006/0609/060801sa01/060801sa01.html">In a 2006 survey</a>, 41% said that their company already used a method with small steps.</p>
+    </div>
+  </section>
+  <section>
+    <h3>2016</h3>
+    <div>
+      <p><a href="https://web.archive.org/web/20210209214101/https://www.scrumalliance.org/ScrumRedesignDEVSite/media/ScrumAllianceMedia/Files%20and%20PDFs/State%20of%20Scrum/State0fScrum_2016_FINAL.pdf">Two weeks</a> was the usual length for teams that worked in small steps. 66% said so in a survey that year. <a href="https://www.theregister.com/software/2016/03/23/how-one-developer-just-broke-node-babel-and-thousands-of-projects-in-11-lines-of-javascript/1274719">The 11 lines</a> were a small shared part called left-pad. Its author took it offline on 22 March 2016, in <a href="https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm">a quarrel over the name</a> of another part. For about two and a half hours thousands of projects could not be put together.</p>
+    </div>
+  </section>
+  <section>
+    <h3>2022 to 2025</h3>
+    <div>
+      <p>The guesses came from <a href="https://github.blog/news-insights/product-news/github-copilot-is-generally-available-to-all-developers/">GitHub Copilot</a>. People <a href="https://arxiv.org/pdf/2205.06537">took about one in four</a>. Most of them <a href="https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/">said that it made them faster</a>. GitHub’s own test of one job agreed, and <a href="https://par.nsf.gov/servlets/purl/10366304">a small study by others</a> found no clear gain.</p>
+      <p>In 2025 I wrote about <a href="https://www.meditationsontech.com/p/the-gentle-violence-of-staying-put">my first app</a>. In the same year two out of three programmers <a href="https://survey.stackoverflow.co/2025/ai">named the same annoyance</a>, answers that are almost right.</p>
+    </div>
+  </section>
+  <section>
+    <h3>Michelangelo</h3>
+    <div>
+      <p>He wrote about sculpture to Benedetto Varchi in about 1547. Some books say 1549. <i lang="it">“Io intendo scultura quella che si fa per forza di levare; quella che si fa per via di porre è simile a la pictura.”</i> “By sculpture I mean the kind that is done by taking away. The kind that is done by putting on is like painting.” <a href="https://www.memofonte.it/home/ricerca/singolo_23.php?id=1077&amp;">His letter</a> is in Florence.</p>
+      <p><a href="https://www.gutenberg.org/cache/epub/32362/pg32362.txt#:~:text=Cut%20away%20this">The story of the stonecutter</a> was told by Giorgio Vasari <a href="https://it.wikisource.org/wiki/Le_vite_de%27_pi%C3%B9_eccellenti_pittori,_scultori_e_architettori_(1550)/Michelangelo_Bonarroti_Fiorentino">in 1550</a>. The statue was for the tomb of Pope Julius II. The letter and the three orders were translated for this page.</p>
+    </div>
+  </section>
+  <section>
+    <h3>What came out again</h3>
+    <div>
+      <p>The hat stands for a feature of RunStory that was meant to tell the AI where to look for mistakes. I asked for it on 21 September 2026. By 3 November it was gone, because in a small test the AI found just as many without it.</p>
+      <p>The marble makes it look as if I cut a lot. In these two programs about one line in ten has come out again. The count of the 51 jobs is from <a href="https://www.meditationsontech.com/p/building-a-software-factory-aint">a post from September 2026</a>. What the second AI found in 35 of them was then fixed. A cleanup this autumn deleted <a href="https://www.meditationsontech.com/p/what-its-like-to-operate-a-software">83 folders of work</a>, and one held designs that nobody had saved. The 19 tests were part of a set of 590. They came out on 1 October 2026.</p>
+    </div>
+  </section>
+  <section>
+    <h3>The little stones</h3>
+    <div>
+      <p>They stand for the 6,323 messages that I typed to the AI agents of these two programs from 9 August to 18 December 2026. An AI sorted them by kind. In 3,277 of them I only want to see, check or understand something, e.g. how far it is, what happened or how a thing works. Of all the others, 1,362 say go, 695 change how a thing looks or works, 476 ask for something new, 235 take something out, and 278 are something else.</p>
+    </div>
+  </section>
+  <section>
+    <h3>Other people</h3>
+    <div>
+      <p>I’m not the first to see it like this. Look at <a href="https://www.jerpint.io/blog/2026-01-24-i-dont-write-code-anymore-i-sculpt-it/">“I don’t write code anymore - I sculpt it”</a>, <a href="https://www.spletzer.com/2026/02/the-angel-in-the-marble/">“The Angel in the Marble”</a>, a post on <a href="https://neonwatty.com/posts/code-carving-is-becoming-a-real-thing/">“code carving”</a>, <a href="https://dmytrokrasun.com/posts/agents-remind-me-of-sculpting/">“Agents remind me of sculpting”</a> and <a href="https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/">Hang Xu’s designers</a>, who choose what to remove.</p>
+    </div>
+  </section>
+  <section>
+    <h3>This page</h3>
+    <div>
+      <p>I said what I wanted, and AI agents built it overnight. AI made the shapes of the cats too. An image model drew them, and <a href="https://github.com/VAST-AI-Research/TripoSG">TripoSG</a> turned the drawings into solid shapes. The wall, the floor and the wood are photographs from <a href="https://polyhaven.com">Poly Haven</a>. Everything else is drawn live in your browser with <a href="https://threejs.org">three.js</a>. The sounds are recordings of real things. The chisel was recorded in the stonemasons’ workshop of York Minster. The letters are Eczar and Atkinson Hyperlegible Next. <a href="%BASE_URL%licences.txt">Thank you to everyone who made them.</a></p>
+      <p><a href="https://www.gregceccarelli.com/writing">More of my writing</a></p>
+    </div>
+  </section>
+</footer>
+</body>
+</html>

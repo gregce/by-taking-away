@@ -1,0 +1,7 @@
+dist/
+work/
+public/
+package-lock.json
+index.html
+look.html
+*.md

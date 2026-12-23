@@ -1,0 +1,18 @@
+# What the 2 tools in this folder need, with Python 3.13. Keep it apart from tools/requirements.txt, in its own
+# environment, because it brings PyTorch with it, about 1.5 GB in all.
+torch==2.16.0
+diffusers==0.43.0
+transformers==5.27.1
+huggingface_hub==2.8.0
+peft==0.22.0
+einops==0.8.2
+omegaconf==2.4.0
+jaxtyping==0.3.11
+typeguard==4.7.0
+opencv-python==5.1.0.95
+rembg[cpu]==2.0.95
+numpy==2.5.5
+scipy==1.18.1
+scikit-image==0.26.0
+trimesh==5.2.6
+pillow==13.0.0

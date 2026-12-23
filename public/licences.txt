@@ -1,0 +1,454 @@
+What this page is made with, and the licenses that travel with it.
+
+The code and the shapes of this page are from By Taking Away (https://github.com/gregce/by-taking-away), copyright 2026 Greg Ceccarelli, Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0). The words of the essay and the picture for shared links are not under this license. All rights reserved.
+
+The photographs of the wall, the floor and the wood are Grey Plaster, Concrete Floor 02 and Old Planks 02 by Rob Tuytel, from Poly Haven (https://polyhaven.com). They are free to use (CC0, https://creativecommons.org/publicdomain/zero/1.0/).
+
+The sounds are recordings of real things. For this page they were cut, cleaned and mixed, some of them play faster or slower, and their loudness was changed. Thank you to all who made them.
+
+These ask for a credit (Creative Commons Attribution):
+- "Large piece of wood being dropped 02" by Jagadamba, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://freesound.org/people/Jagadamba/sounds/258064/
+  Heard as: the block that lands
+- "Stone Mason Workshop-003" by Janaund, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  https://freesound.org/s/274761/
+  Heard as: the chisel
+- "Brick impact sound effect stereo 1" by leonseptavaux, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://freesound.org/people/leonseptavaux/sounds/580242/
+  Heard as: the bricks
+- "Brick impact sound effect stereo 2" by leonseptavaux, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://freesound.org/people/leonseptavaux/sounds/580246/
+  Heard as: the bricks
+- "Wheelwright: wood polishing" by Monika Widzicka, Museum of Municipal Engineering, Sounds of Changes, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://www.soundsofchanges.eu/sound/wheelwright-wood-polishing/
+  Heard as: the hand that rubs, the pulled brick
+
+These are free to use (public domain, or CC0, https://creativecommons.org/publicdomain/zero/1.0/):
+- "Crumble #5" by abstraktgeneriert
+  https://freesound.org/people/abstraktgeneriert/sounds/348948/
+  Heard as: the trickle of small stones
+- "Clatter wood_07" by Adam_N
+  https://freesound.org/s/349268/
+  Heard as: the wooden sticks
+- "Clatter wood_08" by Adam_N
+  https://freesound.org/s/349267/
+  Heard as: the wooden sticks
+- "Clatter wood_10" by Adam_N
+  https://freesound.org/s/349271/
+  Heard as: the wooden sticks
+- "Clatter wood_11" by Adam_N
+  https://freesound.org/s/349273/
+  Heard as: the wooden sticks
+- "RockFall1b" by AlanCat
+  https://freesound.org/people/AlanCat/sounds/381645/
+  Heard as: the wall of bricks that falls
+- "Stone Strike/Hit" by Bricklover
+  https://freesound.org/people/Bricklover/sounds/560966/
+  Heard as: the stones that fall on the table, the stones that fall on the floor, the block that lands
+- "20180430 Setting a glass bottle onto a wooden table" by cabled_mess
+  https://freesound.org/people/cabled_mess/sounds/571571/
+  Heard as: the stones that fall on the table
+- "rocks falling on rock and brik" by charleswassner
+  https://freesound.org/people/charleswassner/sounds/610088/
+  Heard as: the trickle of small stones, the stones that fall on the table, the stones that fall on the floor, the block that lands
+- "sharp smashing ice" by cognito perceptu
+  https://freesound.org/s/267573/
+  Heard as: the stone that cracks
+- "Chalk writing blackboard CsG" by csaszi
+  https://freesound.org/s/346008/
+  Heard as: the chalk
+- "Hits Concrete 10" by Department64
+  https://freesound.org/people/Department64/sounds/544395/
+  Heard as: the stones that fall on the floor, the block that lands
+- "Stone age mill.ogg (Nachbau einer steinzeitlichen Mühle)" by hokuspokus (pdsounds.org)
+  https://commons.wikimedia.org/wiki/File:Stone_age_mill.ogg
+  Heard as: the hand that rubs, the pulled brick
+- "Hammering rock" by ivolipa
+  https://freesound.org/s/332163/
+  Heard as: the stone that cracks
+- "Rock Hitting Log 1 11" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/504393/
+  Heard as: the stones that fall on the table
+- "Rock Hitting Log 1 12" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/504390/
+  Heard as: the stones that fall on the table
+- "Rock Hitting Log 1 13" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/504391/
+  Heard as: the stones that fall on the table
+- "Rock Hitting Log 1 14" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/504384/
+  Heard as: the stones that fall on the table
+- "Rock Hitting Log 1 15" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/504385/
+  Heard as: the stones that fall on the table
+- "Rock Hitting Log 1 2" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/504405/
+  Heard as: the stones that fall on the table
+- "Rock Hitting Wood 1 1" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/504484/
+  Heard as: the trickle of small stones, the stones that fall on the table
+- "Rock Hitting Wood 1 15" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/504505/
+  Heard as: the trickle of small stones, the stones that fall on the table
+- "Rock Hitting Wood 1 16" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/504504/
+  Heard as: the stones that fall on the table
+- "Rock Hitting Wood 1 17" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/504503/
+  Heard as: the trickle of small stones, the stones that fall on the table
+- "Rock Hitting Wood 1 21" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/504498/
+  Heard as: the trickle of small stones, the stones that fall on the table
+- "Rock Hitting Wood 1 6" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/504463/
+  Heard as: the trickle of small stones, the stones that fall on the table
+- "Rock Hitting Wood 1 7" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/504462/
+  Heard as: the trickle of small stones, the stones that fall on the table
+- "Thick Hard Lay Down Wood Table 02" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/551799/
+  Heard as: the stones that fall on the table, the block that lands
+- "Thick Hard Lay Down Wood Table 03" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/551798/
+  Heard as: the stones that fall on the table
+- "Thick Hard Lay Down Wood Table 06" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/551854/
+  Heard as: the stones that fall on the table
+- "Thick Hard Lay Down Wood Table 08" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/551861/
+  Heard as: the block that lands
+- "Thick Hard Lay Down Wood Table 10" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/551858/
+  Heard as: the stones that fall on the table
+- "Thick Hard Lay Down Wood Table 11" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/551859/
+  Heard as: the stones that fall on the table, the block that lands
+- "Thick Hard Lay Down Wood Table 12" by Joao_Janz
+  https://freesound.org/people/Joao_Janz/sounds/551852/
+  Heard as: the stones that fall on the table, the block that lands
+- "two large cobblestone blocks" by jobel0092
+  https://freesound.org/people/jobel0092/sounds/268055/
+  Heard as: the stones that fall on the table, the stones that fall on the floor, the block that lands
+- "balloon in bodyshop 1" by jonsept
+  https://freesound.org/people/jonsept/sounds/579132/
+  Heard as: the echo of the room
+- "balloon in bodyshop 2" by jonsept
+  https://freesound.org/people/jonsept/sounds/579131/
+  Heard as: the echo of the room
+- "putting some solid objects on the table" by jpjurilla
+  https://freesound.org/people/jpjurilla/sounds/562713/
+  Heard as: the trickle of small stones, the stones that fall on the table
+- "EarlyMorningSummerCrickets4AMJuly2012" by kvgarlic
+  https://freesound.org/people/kvgarlic/sounds/162084/
+  Heard as: the crickets
+- "concrete cinder block drop on gravel" by kyles
+  https://freesound.org/people/kyles/sounds/452579/
+  Heard as: the stones that fall on the floor, the block that lands
+- "rocks foley drops drags short and long" by lwdickens
+  https://freesound.org/people/lwdickens/sounds/263498/
+  Heard as: the stones that fall on the table
+- "Foley Stones Falls & Debris Stereo DR05" by Nox_Sound
+  https://freesound.org/people/Nox_Sound/sounds/550342/
+  Heard as: the wall of bricks that falls
+- "R. de São Marçal 104, Lisboa, Portugal - 954 morning birds" by Piotrek Zyla
+  https://archive.org/details/aporee_60416_69395
+  Heard as: the birds
+- "clay tiles" by rightpurdy
+  https://freesound.org/people/rightpurdy/sounds/243516/
+  Heard as: the bricks
+- "Leesburg, VA, USA - Nighttime sounds" by rmacmich
+  https://archive.org/details/aporee_29355_33780
+  Heard as: the crickets
+- "Objeto pesado caindo na madeira" by RoteiroEscroto
+  https://freesound.org/people/RoteiroEscroto/sounds/392083/
+  Heard as: the block that lands
+- "Ambience: Large Empty Studio" by Sheyvan
+  https://freesound.org/people/Sheyvan/sounds/540222/
+  Heard as: the quiet of the room
+- "Gravel Stone Dirt Debris Falling Small 1 1" by Sheyvan
+  https://freesound.org/people/Sheyvan/sounds/569734/
+  Heard as: the trickle of small stones
+- "Gravel Stone Dirt Debris Falling Small 1 6" by Sheyvan
+  https://freesound.org/people/Sheyvan/sounds/569739/
+  Heard as: the trickle of small stones
+- "Stone Impact Rubble Debris 11" by Sheyvan
+  https://freesound.org/s/569507/
+  Heard as: the stone that cracks
+- "Stone Impact Rubble Debris 12" by Sheyvan
+  https://freesound.org/s/569508/
+  Heard as: the stone that cracks
+- "Stone Impact Rubble Debris 14" by Sheyvan
+  https://freesound.org/s/569510/
+  Heard as: the stone that cracks
+- "Stone Impact Rubble Debris 4" by Sheyvan
+  https://freesound.org/s/569500/
+  Heard as: the stone that cracks
+- "Stone Impact Rubble Debris 6" by Sheyvan
+  https://freesound.org/s/569502/
+  Heard as: the stone that cracks
+- "Stone Impact Rubble Debris 7" by Sheyvan
+  https://freesound.org/s/569503/
+  Heard as: the stone that cracks
+- "121120 Hammering, pounding, breaking rocks, voices, Toronto" by TRP
+  https://freesound.org/s/616812/
+  Heard as: the stone that cracks
+- "BACKYARD BLACKBIRD DAWN" by Uganda
+  https://freesound.org/people/Uganda/sounds/33398/
+  Heard as: the birds
+- "R29-31 Slow Wood Floor Creaks (Red Library: Creaks)" by USC School of Cinematic Arts, digitised by Craig Smith
+  https://archive.org/details/Red_Library_Creaks
+  Heard as: the block that lands
+
+
+==============================================================================
+Eczar, the letters of the titles and texts
+==============================================================================
+
+Copyright 2014 The Eczar Project Authors (https://github.com/rosettatype/eczar)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+==============================================================================
+Atkinson Hyperlegible Next, the letters of the small words
+==============================================================================
+
+Copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors (https://github.com/googlefonts/atkinson-hyperlegible-next)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+==============================================================================
+three.js, which draws the picture
+==============================================================================
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+3 small functions in the shaders come from "Hash without Sine" (https://www.shadertoy.com/view/4djSRW), copyright 2014 David Hoskins, under the same MIT license.
+
+
+==============================================================================
+meshoptimizer, which unpacks the shapes
+==============================================================================
+
+MIT License
+
+Copyright (c) 2016-2026 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

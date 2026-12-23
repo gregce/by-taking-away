@@ -1,0 +1,5 @@
+# The Python tools in tools/. The page itself is JavaScript, see .prettierrc.json.
+line-length = 120
+
+[format]
+quote-style = "single"

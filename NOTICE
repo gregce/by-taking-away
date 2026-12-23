@@ -1,0 +1,61 @@
+By Taking Away
+Copyright 2026 Greg Ceccarelli
+
+Everything in this repository is licensed under the Apache License 2.0 (see LICENSE), except what stands below. So you
+may use the code, the tools, the shapes, the drawings, the stills, the films, the texts in docs/ and the prompt. You may
+change them and share them.
+
+AI drew the 2 cats (Google's Nano Banana 2.1, on Replicate), turned the drawings into shapes (TripoSG) and wrote the
+code (Claude). Google, Replicate and Anthropic claim no ownership of what came out. Where the law gives me rights in it,
+you get them under the Apache License 2.0. Where it gives nobody rights, it is free anyway.
+
+--------------------------------------------------------------------------------
+Not under the Apache License: the essay itself
+--------------------------------------------------------------------------------
+The words of the essay and its notes in index.html, its title, and the picture for shared links (public/share.jpg and
+docs/readme/hero.jpg) are (c) 2026 Greg Ceccarelli, all rights reserved. Quote from them and link to them as you like.
+Please don't publish the essay again as it is. Put your own words and your own picture in their place, and you may use
+the rest. Keep public/licences.txt on your page, because it holds the credits that other people ask for.
+
+--------------------------------------------------------------------------------
+Not under the Apache License: work by other people
+--------------------------------------------------------------------------------
+public/licences.txt goes along with the published page. It names everyone below and holds their licenses, or a link to
+them.
+
+  Sounds         63 recordings by 31 people, cut and mixed for this page.
+                 58 are free to use (CC0 or public domain). 5 ask for a credit (CC BY 3.0 or 4.0):
+                   "Large piece of wood being dropped 02" by Jagadamba, CC BY 4.0
+                   "Stone Mason Workshop-003" by Janaund, CC BY 3.0
+                   "Brick impact sound effect stereo 1" by leonseptavaux, CC BY 4.0
+                   "Brick impact sound effect stereo 2" by leonseptavaux, CC BY 4.0
+                   "Wheelwright: wood polishing" by Monika Widzicka, Museum of Municipal Engineering,
+                   Sounds of Changes, CC BY 4.0
+
+  Photographs    Old Planks 02, Grey Plaster and Concrete Floor 02 by Rob Tuytel, from Poly Haven
+                 (https://polyhaven.com), CC0
+
+  Letters        Eczar, copyright 2014 The Eczar Project Authors, SIL Open Font License 1.1
+                 Atkinson Hyperlegible Next, copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors,
+                 SIL Open Font License 1.1
+
+  three.js       Copyright 2010-2026 three.js authors, MIT license. The built page contains it.
+
+  meshoptimizer  Copyright 2016-2026 Arseny Kapoulkine, MIT license. The built page contains its decoder.
+
+  Shader code    3 small functions that make random numbers (hash12, spot and stoneHash in src/) are from "Hash without
+                 Sine" (https://www.shadertoy.com/view/4djSRW), copyright 2014 David Hoskins, MIT license.
+
+--------------------------------------------------------------------------------
+Programs that the tools need
+--------------------------------------------------------------------------------
+They are not part of this repository or of the page. README.md, tools/requirements.txt and tools/first/requirements.txt
+list them. 2 of them have terms that you should know:
+
+  TripoSG        MIT, but parts of its code come from Tencent. Tencent's licenses for these parts do not apply in the
+                 European Union, and 1 of them also not in the United Kingdom and South Korea. Read TripoSG's own NOTICE
+                 before you run tools/first/get-model.sh.
+
+  Blender        Its Python module bpy is under the GPL 3. tools/bricks.py, tools/share.py, tools/clay.py and
+                 tools/chip.py import it. They are under the Apache License 2.0, which is compatible with the GPL 3. If
+                 you pass them on together with bpy, the GPL 3 applies to the whole.

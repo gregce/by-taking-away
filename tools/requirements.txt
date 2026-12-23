@@ -1,0 +1,12 @@
+# What the Python tools need, with Python 3.13. The page itself needs none of it.
+# The 2 tools in tools/first/ have a list of their own.
+numpy==2.5.5
+scipy==1.18.1
+scikit-image==0.26.0
+trimesh==5.2.6
+embreex==4.4.0.post1
+manifold3d==4.0.0
+fast-simplification==0.2.0
+pillow==13.0.0
+soundfile==0.14.0        # only for sounds.py
+bpy==5.3.1               # Blender as a module, only for bricks.py, share.py and clay.py

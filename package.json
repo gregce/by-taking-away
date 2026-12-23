@@ -1,0 +1,47 @@
+{
+  "name": "by-taking-away",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A visual essay about making software by taking away. You read it by scrolling through a real 3D scene.",
+  "keywords": [
+    "visual-essay",
+    "scrollytelling",
+    "threejs",
+    "webgl",
+    "glsl",
+    "ai-agents",
+    "claude-code"
+  ],
+  "homepage": "https://www.gregceccarelli.com/writing/by-taking-away",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gregce/by-taking-away.git"
+  },
+  "bugs": "https://github.com/gregce/by-taking-away/issues",
+  "license": "SEE LICENSE IN NOTICE",
+  "author": "Greg Ceccarelli (https://www.gregceccarelli.com)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "check": "node tools/check.mjs",
+    "stills": "node tools/check.mjs stills",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "5.3.1",
+    "@fontsource-variable/eczar": "5.3.1",
+    "meshoptimizer": "1.3.0",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1",
+    "prettier": "3.10.3",
+    "vite": "8.4.5"
+  }
+}
